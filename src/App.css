@@ -1,0 +1,60 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ce2323;
+  font-weight: 1000;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 50px;
+  font-style: normal;
+  font-display: auto;
+}
+
+.counter-card {
+  background: rgb(166, 218, 231);
+  padding: 100px;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  min-width: 300px;
+}
+
+.counter-card h2 {
+  font-size: 50px;
+  margin: 0 0 20px 0;
+  color: #2012e7;
+  font-weight: 1000;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.btn:active {
+  transform: scale(0.45);
+}
+
+.plus { background: #12af7b; color: white; }
+.minus { background: #da4444; color: white; }
+.reset { background: #dd7a1d; color: rgb(14, 7, 7); }
